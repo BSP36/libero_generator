@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0008",
+ "n": 5,
+ "instruction": "put the black bowl at the back of the table",
+ "platform": "aarch64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0008-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "6a7f544a9baf7a51",
+   "steps": 71
+  },
+  {
+   "episode": "RX-E-0008-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "f49046c403dd3721",
+   "steps": 72
+  },
+  {
+   "episode": "RX-E-0008-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "3c4257e61a9929f9",
+   "steps": 72
+  },
+  {
+   "episode": "RX-E-0008-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "f7f166bdaf088822",
+   "steps": 73
+  },
+  {
+   "episode": "RX-E-0008-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "66e0d1f8ec94664d",
+   "steps": 72
+  }
+ ]
+}

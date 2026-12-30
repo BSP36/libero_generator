@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0002",
+ "n": 5,
+ "instruction": "open the top drawer of the cabinet, take out the black bowl and put it to the right of the cream cheese box",
+ "platform": "aarch64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0002-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "3bbbf036991497b2",
+   "steps": 169
+  },
+  {
+   "episode": "RX-E-0002-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "0551331ca870d003",
+   "steps": 158
+  },
+  {
+   "episode": "RX-E-0002-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "dc9ad14047a2b735",
+   "steps": 157
+  },
+  {
+   "episode": "RX-E-0002-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "0ba29a36b6124864",
+   "steps": 159
+  },
+  {
+   "episode": "RX-E-0002-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "f67880946842f958",
+   "steps": 156
+  }
+ ]
+}

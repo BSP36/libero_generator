@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0006",
+ "n": 5,
+ "instruction": "put the ramekin in the middle drawer of the cabinet and close the drawer",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0006-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "fc6fd724785b5f8e",
+   "steps": 151
+  },
+  {
+   "episode": "RX-E-0006-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "a52c2203df3bf2ae",
+   "steps": 151
+  },
+  {
+   "episode": "RX-E-0006-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "578125042dfbc32a",
+   "steps": 150
+  },
+  {
+   "episode": "RX-E-0006-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "6134c8234862338a",
+   "steps": 164
+  },
+  {
+   "episode": "RX-E-0006-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "f32c2c3f430ef004",
+   "steps": 153
+  }
+ ]
+}

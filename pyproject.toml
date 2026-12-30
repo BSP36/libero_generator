@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "libero_generator"
+version = "0.1.0"
+description = "LIBERO-like robot demonstrations from a BDDL file"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "BSP36"}]
+dependencies = [
+    "numpy>=1.26",
+    "h5py>=3.10",
+]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.7", "imageio>=2.30", "imageio-ffmpeg>=0.5", "pillow"]
+qc = ["pandas>=2.0"]
+dev = ["pytest>=8", "scipy>=1.10", "pandas>=2.0"]
+
+# Used from the checkout: `pip install -e ".[viz,qc,dev]"` for the host tools.
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "vendor"]

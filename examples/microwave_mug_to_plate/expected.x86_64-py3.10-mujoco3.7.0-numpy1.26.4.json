@@ -1,0 +1,50 @@
+{
+ "name": "RX-E-0001",
+ "n": 5,
+ "instruction": "take the yellow and white mug out of the microwave and put it on the plate",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0001-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "8d1a051eefc6bced",
+   "steps": 176
+  },
+  {
+   "episode": "RX-E-0001-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "87b4bc0b1543fff0",
+   "steps": 179
+  },
+  {
+   "episode": "RX-E-0001-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "5c53285b6dfbe78d",
+   "steps": 188
+  },
+  {
+   "episode": "RX-E-0001-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "56e1ec4bc4960692",
+   "steps": 188
+  },
+  {
+   "episode": "RX-E-0001-0004",
+   "accepted": false,
+   "reason": "generation_failed",
+   "actions_sha16": null,
+   "steps": null
+  },
+  {
+   "episode": "RX-E-0001-0000_s1",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "a873ec764d4bf260",
+   "steps": 167
+  }
+ ]
+}

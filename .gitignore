@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+# generated data never goes into the repository (runs, videos and frames live in the workspace)
+*.npy
+*.npz
+*.mp4
+*.hdf5
+runs/
+ops/evaluator_models/*.lock
+# shipped scenes and example initial states are part of the repository
+!ops/scenes/*.npz
+!examples/*/inits/*.npz
+# the default workspace of docker/run_sim.sh (runs, inits, logs)
+workspace/
+# MuJoCo writes this into the working directory when a simulation becomes unstable
+MUJOCO_LOG.TXT
+# local notes that are not part of the repository
+.local/

@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0005",
+ "n": 5,
+ "instruction": "take the moka pot off the stove and put it between the other moka pot and the stove",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0005-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "7a58865e99869122",
+   "steps": 70
+  },
+  {
+   "episode": "RX-E-0005-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "bdb048fee00f64b2",
+   "steps": 76
+  },
+  {
+   "episode": "RX-E-0005-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "ead449adae6231c4",
+   "steps": 74
+  },
+  {
+   "episode": "RX-E-0005-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "1d899b27a2dd7059",
+   "steps": 74
+  },
+  {
+   "episode": "RX-E-0005-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "d4bc92bd00a649cc",
+   "steps": 74
+  }
+ ]
+}

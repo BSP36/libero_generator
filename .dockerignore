@@ -1,0 +1,3 @@
+# The build reads only the package list; nothing else of the checkout is sent to the docker daemon.
+*
+!docker/requirements.txt

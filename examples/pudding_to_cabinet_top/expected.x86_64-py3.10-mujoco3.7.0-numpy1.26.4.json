@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0009",
+ "n": 5,
+ "instruction": "take the chocolate pudding off the cookies box and put it on top of the cabinet",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0009-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "795108c5ca6625d9",
+   "steps": 92
+  },
+  {
+   "episode": "RX-E-0009-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "62a5d9cd09e2795c",
+   "steps": 95
+  },
+  {
+   "episode": "RX-E-0009-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "440dff5409c34001",
+   "steps": 96
+  },
+  {
+   "episode": "RX-E-0009-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "ff8010bf09c87ecc",
+   "steps": 97
+  },
+  {
+   "episode": "RX-E-0009-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "5bede21e3c974fff",
+   "steps": 96
+  }
+ ]
+}

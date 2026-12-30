@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0003",
+ "n": 5,
+ "instruction": "take the alphabet soup off the cabinet shelf and put it on the plate",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0003-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "ab23ecca3a27a867",
+   "steps": 182
+  },
+  {
+   "episode": "RX-E-0003-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "ce1637e9a2edad30",
+   "steps": 183
+  },
+  {
+   "episode": "RX-E-0003-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "1dfd42b2b8ecfee5",
+   "steps": 182
+  },
+  {
+   "episode": "RX-E-0003-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "5ef0b0be0ab020c5",
+   "steps": 183
+  },
+  {
+   "episode": "RX-E-0003-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "76e2f718a41e4995",
+   "steps": 163
+  }
+ ]
+}

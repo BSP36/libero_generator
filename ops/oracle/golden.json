@@ -1,0 +1,103 @@
+{
+ "version": "2.0.0",
+ "episodes": [
+  {
+   "suite": "libero_spatial",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "demo": "demo_0",
+   "success": true,
+   "collided": false,
+   "total_steps": 76,
+   "max_disp_mm": 0.0,
+   "ee_end": [
+    0.094067,
+    0.144565,
+    0.96233
+   ]
+  },
+  {
+   "suite": "libero_spatial",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "demo": "demo_1",
+   "success": true,
+   "collided": false,
+   "total_steps": 71,
+   "max_disp_mm": 0.0,
+   "ee_end": [
+    0.07153,
+    0.130838,
+    0.958434
+   ]
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_bowl_on_the_stove",
+   "demo": "demo_0",
+   "success": false,
+   "collided": true,
+   "total_steps": 83,
+   "max_disp_mm": 45.2466,
+   "ee_end": [
+    -0.273321,
+    0.249673,
+    0.962265
+   ]
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_bowl_on_the_stove",
+   "demo": "demo_3",
+   "success": true,
+   "collided": false,
+   "total_steps": 85,
+   "max_disp_mm": 0.0,
+   "ee_end": [
+    -0.243972,
+    0.228741,
+    0.972151
+   ]
+  },
+  {
+   "suite": "libero_10",
+   "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+   "demo": "demo_0",
+   "success": true,
+   "collided": false,
+   "total_steps": 226,
+   "max_disp_mm": 0.0,
+   "ee_end": [
+    0.006979,
+    0.384872,
+    0.526573
+   ]
+  },
+  {
+   "suite": "libero_90",
+   "task": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet",
+   "demo": "demo_0",
+   "success": true,
+   "collided": false,
+   "total_steps": 59,
+   "max_disp_mm": 0.0,
+   "ee_end": [
+    -0.030737,
+    -0.097604,
+    0.993722
+   ]
+  },
+  {
+   "suite": "libero_90",
+   "task": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet",
+   "demo": "demo_5",
+   "success": true,
+   "collided": false,
+   "total_steps": 77,
+   "max_disp_mm": 0.0,
+   "ee_end": [
+    -0.031895,
+    -0.090648,
+    1.01143
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">libero_generator pipeline</title>
+<desc id="d">A BDDL task and initial states are planned into primitives and skills, executed through a frozen oracle in the physics of a LIBERO-plus environment, verified by an open-loop replay, written as demonstrations and scanned by dataset_qc. Rejected attempts go through a failure packet, a judge and a remedy back into planning.</desc>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5" fill="none" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<text x="20" y="26" font-size="11" fill="#9198a1" font-weight="700" text-anchor="start">GENERATION</text>
+<rect x="20" y="44" width="136" height="158" rx="12" fill="none" stroke="#30363d" stroke-width="1.2"/>
+<text x="36" y="74" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Inputs</text>
+<rect x="32" y="90" width="112" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="88.0" y="107.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">task.bddl</text>
+<rect x="32" y="124" width="112" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="88.0" y="141.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">initial states</text>
+<rect x="32" y="158" width="112" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="88.0" y="175.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">options.json</text>
+<rect x="178" y="44" width="178" height="158" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<rect x="178" y="58" width="3.5" height="22" rx="1.75" fill="#58a6ff"/>
+<circle cx="204" cy="69" r="11" fill="#58a6ff"/>
+<text x="204" y="73.5" font-size="12.5" fill="#0d1117" font-weight="700" text-anchor="middle">1</text>
+<text x="223" y="74" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Plan</text>
+<text x="194" y="106" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">goal literals &#8594; primitives</text>
+<text x="194" y="127" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">skills from a shared catalog</text>
+<text x="194" y="148" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">object poses and</text>
+<text x="194" y="169" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">collision geometry</text>
+<rect x="378" y="44" width="178" height="158" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<rect x="378" y="58" width="3.5" height="22" rx="1.75" fill="#58a6ff"/>
+<circle cx="404" cy="69" r="11" fill="#58a6ff"/>
+<text x="404" y="73.5" font-size="12.5" fill="#0d1117" font-weight="700" text-anchor="middle">2</text>
+<text x="423" y="74" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Execute</text>
+<text x="394" y="106" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">frozen oracle</text>
+<text x="394" y="127" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">LIBERO-plus physics</text>
+<text x="394" y="148" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">7-D actions at 20 Hz</text>
+<text x="394" y="169" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">step budget per episode</text>
+<rect x="578" y="44" width="178" height="158" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<rect x="578" y="58" width="3.5" height="22" rx="1.75" fill="#58a6ff"/>
+<circle cx="604" cy="69" r="11" fill="#58a6ff"/>
+<text x="604" y="73.5" font-size="12.5" fill="#0d1117" font-weight="700" text-anchor="middle">3</text>
+<text x="623" y="74" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Verify</text>
+<text x="594" y="106" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">open-loop replay</text>
+<text x="594" y="127" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">in a fresh environment</text>
+<text x="594" y="148" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">goal reached,</text>
+<text x="594" y="169" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">nothing else moved &gt; 1 mm</text>
+<rect x="832" y="44" width="148" height="158" rx="12" fill="#12261e" stroke="#3fb950" stroke-width="1.2"/>
+<text x="848" y="74" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Demonstrations</text>
+<text x="848" y="106" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">one .npz per episode</text>
+<text x="848" y="127" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">front + wrist images</text>
+<text x="848" y="148" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">robot state, actions</text>
+<text x="848" y="169" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">language instruction</text>
+<path d="M159 123.0 L174 123.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)"/>
+<path d="M359 123.0 L374 123.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)"/>
+<path d="M559 123.0 L574 123.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)"/>
+<path d="M760 123.0 L827 123.0" fill="none" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ag)"/>
+<text x="793" y="114.0" font-size="10.5" fill="#3fb950" font-weight="600" text-anchor="middle">accepted</text>
+<rect x="832" y="262" width="148" height="96" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<circle cx="858" cy="287" r="11" fill="#3fb950"/>
+<text x="858" y="291.5" font-size="12.5" fill="#0d1117" font-weight="700" text-anchor="middle">4</text>
+<text x="877" y="292" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Quality</text>
+<text x="848" y="320" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">dataset_qc scan</text>
+<text x="848" y="341" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">defects that hurt training</text>
+<path d="M906 204 L906 257" fill="none" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ag)"/>
+<text x="378" y="248" font-size="11" fill="#f0883e" font-weight="700" text-anchor="start">FAILURE FEEDBACK</text>
+<rect x="578" y="262" width="178" height="96" rx="12" fill="#2a1a0c" stroke="#f0883e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="594" y="292" font-size="14.5" fill="#e6edf3" font-weight="700" text-anchor="start">Failure packet</text>
+<text x="594" y="318" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">reason, detail, records</text>
+<text x="594" y="339" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">of the rejected attempt</text>
+<rect x="378" y="262" width="178" height="96" rx="12" fill="#2a1a0c" stroke="#f0883e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="394" y="292" font-size="14.5" fill="#e6edf3" font-weight="700" text-anchor="start">Judge</text>
+<text x="394" y="318" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">a coding agent reads the</text>
+<text x="394" y="339" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">packet and decides</text>
+<rect x="178" y="262" width="178" height="96" rx="12" fill="#2a1a0c" stroke="#f0883e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="194" y="292" font-size="14.5" fill="#e6edf3" font-weight="700" text-anchor="start">Remedy</text>
+<text x="194" y="318" font-size="12.5" fill="#e6edf3" font-weight="400" text-anchor="start">retry with new settings,</text>
+<text x="194" y="339" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">or a request for a new skill</text>
+<path d="M667 204 L667 257" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aw)" stroke-dasharray="5 4"/>
+<text x="677" y="236" font-size="10.5" fill="#f0883e" font-weight="600" text-anchor="start">rejected</text>
+<path d="M574 310 L561 310" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aw)" stroke-dasharray="5 4"/>
+<path d="M374 310 L361 310" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aw)" stroke-dasharray="5 4"/>
+<path d="M267 260 L267 207" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aw)" stroke-dasharray="5 4"/>
+<rect x="20" y="392" width="960" height="88" rx="12" fill="none" stroke="#30363d" stroke-width="1.2"/>
+<text x="36" y="420" font-size="13.5" fill="#e6edf3" font-weight="700" text-anchor="start">Five primitives, built from shared skills</text>
+<text x="964" y="420" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">goals: On · In · Open · Close · Turnon · Turnoff, alone or combined</text>
+<rect x="36" y="438" width="160" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="116.0" y="455.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">pick_and_place</text>
+<rect x="252.5" y="438" width="154" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="329.5" y="455.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">pick_and_drop</text>
+<rect x="463.0" y="438" width="108" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="517.0" y="455.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">insert</text>
+<rect x="627.5" y="438" width="136" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="695.5" y="455.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">open_close</text>
+<rect x="820.0" y="438" width="144" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="892.0" y="455.5" font-size="11.5" fill="#e6edf3" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">turn_on_off</text>
+</svg>

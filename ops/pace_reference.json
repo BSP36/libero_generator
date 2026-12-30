@@ -1,0 +1,456 @@
+{
+ "version": 2,
+ "method": "median over the task's reference dataset episodes whose evaluator replay succeeds (>= 5, else all of the task's episodes)",
+ "tasks": {
+  "libero_90/KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-01",
+   "n_steps": 63.0,
+   "avg_cartesian_jerk": 1.5011610984802246
+  },
+  "libero_90/KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it": {
+   "task_id": "N-02",
+   "n_steps": 190.0,
+   "avg_cartesian_jerk": 2.319310784339905
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-03",
+   "n_steps": 109.0,
+   "avg_cartesian_jerk": 1.9878396391868591
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it": {
+   "task_id": "N-04",
+   "n_steps": 167.0,
+   "avg_cartesian_jerk": 2.7689366340637207
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it": {
+   "task_id": "N-05",
+   "n_steps": 162.5,
+   "avg_cartesian_jerk": 3.2423356771469116
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_chocolate_pudding_in_the_top_drawer_of_the_cabinet_and_close_it": {
+   "task_id": "N-06",
+   "n_steps": 164.0,
+   "avg_cartesian_jerk": 3.45610785484314
+  },
+  "libero_90/KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet": {
+   "task_id": "N-07",
+   "n_steps": 113.5,
+   "avg_cartesian_jerk": 2.516890287399292
+  },
+  "libero_90/KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-08",
+   "n_steps": 77.0,
+   "avg_cartesian_jerk": 1.994119644165039
+  },
+  "libero_90/KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet_and_put_the_bowl_in_it": {
+   "task_id": "N-09",
+   "n_steps": 179.5,
+   "avg_cartesian_jerk": 2.9621834754943848
+  },
+  "libero_90/KITCHEN_SCENE1_put_the_black_bowl_on_the_plate": {
+   "task_id": "N-10",
+   "n_steps": 110.0,
+   "avg_cartesian_jerk": 1.889604389667511
+  },
+  "libero_90/KITCHEN_SCENE1_put_the_black_bowl_on_top_of_the_cabinet": {
+   "task_id": "N-11",
+   "n_steps": 116.0,
+   "avg_cartesian_jerk": 1.7062727212905884
+  },
+  "libero_90/KITCHEN_SCENE2_open_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-12",
+   "n_steps": 62.0,
+   "avg_cartesian_jerk": 2.505011558532715
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_black_bowl_at_the_back_on_the_plate": {
+   "task_id": "N-13",
+   "n_steps": 93.0,
+   "avg_cartesian_jerk": 1.8490597009658811
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_black_bowl_at_the_front_on_the_plate": {
+   "task_id": "N-14",
+   "n_steps": 116.5,
+   "avg_cartesian_jerk": 1.862396776676178
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate": {
+   "task_id": "N-15",
+   "n_steps": 90.0,
+   "avg_cartesian_jerk": 2.4916614294052124
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_top_of_the_cabinet": {
+   "task_id": "N-16",
+   "n_steps": 120.0,
+   "avg_cartesian_jerk": 1.8412051796913147
+  },
+  "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle": {
+   "task_id": "N-17",
+   "n_steps": 106.0,
+   "avg_cartesian_jerk": 2.203898549079895
+  },
+  "libero_90/KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl": {
+   "task_id": "N-18",
+   "n_steps": 91.0,
+   "avg_cartesian_jerk": 2.545844554901123
+  },
+  "libero_90/KITCHEN_SCENE3_put_the_frying_pan_on_the_stove": {
+   "task_id": "N-19",
+   "n_steps": 175.5,
+   "avg_cartesian_jerk": 1.4629679918289185
+  },
+  "libero_90/KITCHEN_SCENE3_put_the_moka_pot_on_the_stove": {
+   "task_id": "N-20",
+   "n_steps": 132.0,
+   "avg_cartesian_jerk": 1.6106102466583252
+  },
+  "libero_90/KITCHEN_SCENE3_turn_on_the_stove": {
+   "task_id": "N-21",
+   "n_steps": 79.0,
+   "avg_cartesian_jerk": 1.9748576283454895
+  },
+  "libero_90/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_frying_pan_on_it": {
+   "task_id": "N-22",
+   "n_steps": 249.0,
+   "avg_cartesian_jerk": 2.6157256364822388
+  },
+  "libero_90/KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet": {
+   "task_id": "N-23",
+   "n_steps": 98.0,
+   "avg_cartesian_jerk": 2.549440622329712
+  },
+  "libero_90/KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet_and_open_the_top_drawer": {
+   "task_id": "N-24",
+   "n_steps": 214.0,
+   "avg_cartesian_jerk": 3.1574840545654297
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet": {
+   "task_id": "N-25",
+   "n_steps": 114.0,
+   "avg_cartesian_jerk": 1.8325982093811035
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_black_bowl_on_top_of_the_cabinet": {
+   "task_id": "N-26",
+   "n_steps": 140.0,
+   "avg_cartesian_jerk": 1.3988059163093567
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet": {
+   "task_id": "N-27",
+   "n_steps": 107.0,
+   "avg_cartesian_jerk": 2.662407636642456
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack": {
+   "task_id": "N-28",
+   "n_steps": 200.0,
+   "avg_cartesian_jerk": 1.1347343921661377
+  },
+  "libero_90/KITCHEN_SCENE5_close_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-29",
+   "n_steps": 60.0,
+   "avg_cartesian_jerk": 1.6836889386177063
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-30",
+   "n_steps": 108.0,
+   "avg_cartesian_jerk": 2.049054980278015
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_black_bowl_on_the_plate": {
+   "task_id": "N-31",
+   "n_steps": 112.0,
+   "avg_cartesian_jerk": 2.1056989431381226
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_black_bowl_on_top_of_the_cabinet": {
+   "task_id": "N-32",
+   "n_steps": 131.0,
+   "avg_cartesian_jerk": 1.6366834044456482
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_ketchup_in_the_top_drawer_of_the_cabinet": {
+   "task_id": "N-33",
+   "n_steps": 191.5,
+   "avg_cartesian_jerk": 2.0206453800201416
+  },
+  "libero_90/KITCHEN_SCENE6_close_the_microwave": {
+   "task_id": "N-34",
+   "n_steps": 177.5,
+   "avg_cartesian_jerk": 2.323594570159912
+  },
+  "libero_90/KITCHEN_SCENE6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug": {
+   "task_id": "N-35",
+   "n_steps": 111.0,
+   "avg_cartesian_jerk": 2.425504446029663
+  },
+  "libero_90/KITCHEN_SCENE7_open_the_microwave": {
+   "task_id": "N-36",
+   "n_steps": 133.0,
+   "avg_cartesian_jerk": 2.0983071327209477
+  },
+  "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate": {
+   "task_id": "N-37",
+   "n_steps": 162.0,
+   "avg_cartesian_jerk": 1.1163885593414309
+  },
+  "libero_90/KITCHEN_SCENE7_put_the_white_bowl_to_the_right_of_the_plate": {
+   "task_id": "N-38",
+   "n_steps": 122.0,
+   "avg_cartesian_jerk": 1.9823617935180664
+  },
+  "libero_90/KITCHEN_SCENE8_put_the_right_moka_pot_on_the_stove": {
+   "task_id": "N-39",
+   "n_steps": 176.5,
+   "avg_cartesian_jerk": 1.3107082843780518
+  },
+  "libero_90/KITCHEN_SCENE8_turn_off_the_stove": {
+   "task_id": "N-40",
+   "n_steps": 151.0,
+   "avg_cartesian_jerk": 1.5138617753982544
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_frying_pan_on_the_cabinet_shelf": {
+   "task_id": "N-41",
+   "n_steps": 171.0,
+   "avg_cartesian_jerk": 1.4379925727844238
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_frying_pan_on_top_of_the_cabinet": {
+   "task_id": "N-42",
+   "n_steps": 154.0,
+   "avg_cartesian_jerk": 2.1243966817855835
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_frying_pan_under_the_cabinet_shelf": {
+   "task_id": "N-43",
+   "n_steps": 142.0,
+   "avg_cartesian_jerk": 1.6468695402145386
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_white_bowl_on_top_of_the_cabinet": {
+   "task_id": "N-44",
+   "n_steps": 129.0,
+   "avg_cartesian_jerk": 1.678635597229004
+  },
+  "libero_90/KITCHEN_SCENE9_turn_on_the_stove": {
+   "task_id": "N-45",
+   "n_steps": 103.0,
+   "avg_cartesian_jerk": 1.3311652541160583
+  },
+  "libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it": {
+   "task_id": "N-46",
+   "n_steps": 236.0,
+   "avg_cartesian_jerk": 2.2362406253814697
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_alphabet_soup_and_put_it_in_the_basket": {
+   "task_id": "N-47",
+   "n_steps": 118.0,
+   "avg_cartesian_jerk": 2.0312806367874146
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket": {
+   "task_id": "N-48",
+   "n_steps": 127.5,
+   "avg_cartesian_jerk": 2.0585137605667114
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_ketchup_and_put_it_in_the_basket": {
+   "task_id": "N-49",
+   "n_steps": 146.0,
+   "avg_cartesian_jerk": 1.4850189685821533
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket": {
+   "task_id": "N-50",
+   "n_steps": 136.0,
+   "avg_cartesian_jerk": 2.551956057548523
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_alphabet_soup_and_put_it_in_the_basket": {
+   "task_id": "N-51",
+   "n_steps": 118.5,
+   "avg_cartesian_jerk": 2.5462727546691895
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_butter_and_put_it_in_the_basket": {
+   "task_id": "N-52",
+   "n_steps": 111.0,
+   "avg_cartesian_jerk": 3.071311593055725
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket": {
+   "task_id": "N-53",
+   "n_steps": 96.0,
+   "avg_cartesian_jerk": 3.067889094352722
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_orange_juice_and_put_it_in_the_basket": {
+   "task_id": "N-54",
+   "n_steps": 142.0,
+   "avg_cartesian_jerk": 1.753279209136963
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_tomato_sauce_and_put_it_in_the_basket": {
+   "task_id": "N-55",
+   "n_steps": 83.0,
+   "avg_cartesian_jerk": 4.417155742645264
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_alphabet_soup_and_put_it_in_the_tray": {
+   "task_id": "N-56",
+   "n_steps": 101.5,
+   "avg_cartesian_jerk": 2.912560224533081
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_butter_and_put_it_in_the_tray": {
+   "task_id": "N-57",
+   "n_steps": 85.0,
+   "avg_cartesian_jerk": 4.058914661407471
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_cream_cheese_and_put_it_in_the_tray": {
+   "task_id": "N-58",
+   "n_steps": 135.0,
+   "avg_cartesian_jerk": 2.092787027359009
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_ketchup_and_put_it_in_the_tray": {
+   "task_id": "N-59",
+   "n_steps": 135.0,
+   "avg_cartesian_jerk": 1.283595085144043
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_tomato_sauce_and_put_it_in_the_tray": {
+   "task_id": "N-60",
+   "n_steps": 89.5,
+   "avg_cartesian_jerk": 2.26961088180542
+  },
+  "libero_90/LIVING_ROOM_SCENE4_pick_up_the_black_bowl_on_the_left_and_put_it_in_the_tray": {
+   "task_id": "N-61",
+   "n_steps": 106.0,
+   "avg_cartesian_jerk": 1.6276469230651855
+  },
+  "libero_90/LIVING_ROOM_SCENE4_pick_up_the_chocolate_pudding_and_put_it_in_the_tray": {
+   "task_id": "N-62",
+   "n_steps": 135.0,
+   "avg_cartesian_jerk": 2.0313377380371094
+  },
+  "libero_90/LIVING_ROOM_SCENE4_pick_up_the_salad_dressing_and_put_it_in_the_tray": {
+   "task_id": "N-63",
+   "n_steps": 100.0,
+   "avg_cartesian_jerk": 2.531553626060486
+  },
+  "libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray": {
+   "task_id": "N-64",
+   "n_steps": 192.0,
+   "avg_cartesian_jerk": 1.9371075630187988
+  },
+  "libero_90/LIVING_ROOM_SCENE4_stack_the_right_bowl_on_the_left_bowl_and_place_them_in_the_tray": {
+   "task_id": "N-65",
+   "n_steps": 217.0,
+   "avg_cartesian_jerk": 2.2151689529418945
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_left_plate": {
+   "task_id": "N-66",
+   "n_steps": 117.0,
+   "avg_cartesian_jerk": 2.026676177978516
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_right_plate": {
+   "task_id": "N-67",
+   "n_steps": 110.5,
+   "avg_cartesian_jerk": 2.6191784143447876
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate": {
+   "task_id": "N-68",
+   "n_steps": 83.0,
+   "avg_cartesian_jerk": 2.6247036457061768
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate": {
+   "task_id": "N-69",
+   "n_steps": 81.0,
+   "avg_cartesian_jerk": 3.0183686017990112
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_left_of_the_plate": {
+   "task_id": "N-70",
+   "n_steps": 106.0,
+   "avg_cartesian_jerk": 2.3980655670166016
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_right_of_the_plate": {
+   "task_id": "N-71",
+   "n_steps": 79.0,
+   "avg_cartesian_jerk": 3.193057894706726
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_red_mug_on_the_plate": {
+   "task_id": "N-72",
+   "n_steps": 107.5,
+   "avg_cartesian_jerk": 2.09054696559906
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate": {
+   "task_id": "N-73",
+   "n_steps": 131.5,
+   "avg_cartesian_jerk": 1.2384069561958313
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy": {
+   "task_id": "N-74",
+   "n_steps": 155.5,
+   "avg_cartesian_jerk": 1.4582088589668274
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy": {
+   "task_id": "N-75",
+   "n_steps": 141.0,
+   "avg_cartesian_jerk": 1.8651319742202759
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy": {
+   "task_id": "N-76",
+   "n_steps": 142.5,
+   "avg_cartesian_jerk": 1.7995426058769226
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy": {
+   "task_id": "N-77",
+   "n_steps": 123.0,
+   "avg_cartesian_jerk": 1.9674691557884216
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": {
+   "task_id": "N-78",
+   "n_steps": 125.5,
+   "avg_cartesian_jerk": 1.9094860553741455
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy": {
+   "task_id": "N-79",
+   "n_steps": 133.0,
+   "avg_cartesian_jerk": 1.7120105624198914
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy": {
+   "task_id": "N-80",
+   "n_steps": 107.0,
+   "avg_cartesian_jerk": 2.0718789100646973
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy": {
+   "task_id": "N-81",
+   "n_steps": 122.0,
+   "avg_cartesian_jerk": 2.163195848464966
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy": {
+   "task_id": "N-82",
+   "n_steps": 150.0,
+   "avg_cartesian_jerk": 1.9448603391647337
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy": {
+   "task_id": "N-83",
+   "n_steps": 125.5,
+   "avg_cartesian_jerk": 1.6462552547454834
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy": {
+   "task_id": "N-84",
+   "n_steps": 120.0,
+   "avg_cartesian_jerk": 2.5704915523529053
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy": {
+   "task_id": "N-85",
+   "n_steps": 109.5,
+   "avg_cartesian_jerk": 2.053458452224731
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy": {
+   "task_id": "N-86",
+   "n_steps": 93.5,
+   "avg_cartesian_jerk": 2.5569669008255005
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_in_the_middle_and_place_it_on_the_cabinet_shelf": {
+   "task_id": "N-87",
+   "n_steps": 142.5,
+   "avg_cartesian_jerk": 1.6288073658943176
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_left_and_place_it_on_top_of_the_shelf": {
+   "task_id": "N-88",
+   "n_steps": 140.0,
+   "avg_cartesian_jerk": 1.5355905890464783
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_on_the_cabinet_shelf": {
+   "task_id": "N-89",
+   "n_steps": 87.5,
+   "avg_cartesian_jerk": 2.6368141174316406
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf": {
+   "task_id": "N-90",
+   "n_steps": 101.0,
+   "avg_cartesian_jerk": 1.891694962978363
+  }
+ }
+}

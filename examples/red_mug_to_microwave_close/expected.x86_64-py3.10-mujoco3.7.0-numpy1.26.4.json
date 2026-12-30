@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0010",
+ "n": 5,
+ "instruction": "put the red mug in the microwave and close the microwave",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0010-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "2115ab29a7c485a8",
+   "steps": 212
+  },
+  {
+   "episode": "RX-E-0010-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "52784d8aa534329f",
+   "steps": 209
+  },
+  {
+   "episode": "RX-E-0010-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "3fa7c7b3bd33f67f",
+   "steps": 213
+  },
+  {
+   "episode": "RX-E-0010-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "ad8c84fcac493143",
+   "steps": 206
+  },
+  {
+   "episode": "RX-E-0010-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "bf3077ae0d41e821",
+   "steps": 205
+  }
+ ]
+}

@@ -1,0 +1,1248 @@
+{
+ "bowl_to_table_back": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/bowl_to_table_back/bowl_to_table_back.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "akita_black_bowl_1_main": 0.005591,
+   "plate_1_main": 0.011522,
+   "table": 60.0,
+   "wooden_cabinet_1_main": 9.176239
+  },
+  "nbody": 30,
+  "ngeom": 181,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "681b16c8c0995da7ef57d6b702549bc5925d1ce13061f6c5bd72b17d57e6b575",
+  "suite": "examples/bowl_to_table_back",
+  "timestep": 0.002
+ },
+ "caddy_mug_to_table": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/caddy_mug_to_table/caddy_mug_to_table.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "black_book_1_main": 0.042547,
+   "desk_caddy_1_main": 0.277963,
+   "red_coffee_mug_1_main": 0.029353,
+   "study_table": 29.62812
+  },
+  "nbody": 26,
+  "ngeom": 123,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "0dc37bbb380df19018bff1af00a212f809aca1fd19fd49703cdb360e853dccee",
+  "suite": "examples/caddy_mug_to_table",
+  "timestep": 0.002
+ },
+ "microwave_mug_to_plate": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/microwave_mug_to_plate/microwave_mug_to_plate.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "alphabet_soup_1_main": 0.025851,
+   "cream_cheese_1_main": 0.006194,
+   "microwave_1_main": 3.26,
+   "plate_1_main": 0.011522,
+   "table": 60.0,
+   "white_yellow_mug_1_main": 0.030912
+  },
+  "nbody": 29,
+  "ngeom": 179,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "30c099feeb7f5ad7455476b6394c0d28498ce75627ee2e8e0a643558c742425d",
+  "suite": "examples/microwave_mug_to_plate",
+  "timestep": 0.002
+ },
+ "moka_pot_between": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/moka_pot_between/moka_pot_between.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "flat_stove_1_main": 4.4801,
+   "moka_pot_1_main": 0.068243,
+   "moka_pot_2_main": 0.068243,
+   "table": 60.0
+  },
+  "nbody": 30,
+  "ngeom": 143,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "771623c92d3e8641912773378c280ec2851823f7d659e38e1f5fd9c50d9cdb39",
+  "suite": "examples/moka_pot_between",
+  "timestep": 0.002
+ },
+ "open_drawer_take_bowl": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/open_drawer_take_bowl/open_drawer_take_bowl.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "akita_black_bowl_1_main": 0.005591,
+   "cream_cheese_1_main": 0.006194,
+   "flat_stove_1_main": 4.4801,
+   "plate_1_main": 0.011522,
+   "table": 60.0,
+   "wine_bottle_1_main": 0.015394,
+   "wine_rack_1_main": 0.152748,
+   "wooden_cabinet_1_main": 9.176239
+  },
+  "nbody": 38,
+  "ngeom": 239,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "ea80f3ae2ef8e4bf6eed28d4aa7060a9fea86e8890e0cba484d2e7a8eaf412d4",
+  "suite": "examples/open_drawer_take_bowl",
+  "timestep": 0.002
+ },
+ "pudding_to_cabinet_top": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/pudding_to_cabinet_top/pudding_to_cabinet_top.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "akita_black_bowl_1_main": 0.005591,
+   "chocolate_pudding_1_main": 0.010186,
+   "cookies_1_main": 0.009643,
+   "ketchup_1_main": 0.023217,
+   "plate_1_main": 0.011522,
+   "table": 60.0,
+   "white_cabinet_1_main": 9.176239
+  },
+  "nbody": 33,
+  "ngeom": 198,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "aab740180c952c336d4e0e321107b828e2dea3036b7032a6b81e4eece302e5b2",
+  "suite": "examples/pudding_to_cabinet_top",
+  "timestep": 0.002
+ },
+ "ramekin_to_drawer_close": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/ramekin_to_drawer_close/ramekin_to_drawer_close.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "akita_black_bowl_1_main": 0.005591,
+   "akita_black_bowl_2_main": 0.005591,
+   "akita_black_bowl_3_main": 0.005591,
+   "glazed_rim_porcelain_ramekin_1_main": 0.00966,
+   "plate_1_main": 0.011522,
+   "table": 60.0,
+   "wooden_cabinet_1_main": 9.176239
+  },
+  "nbody": 33,
+  "ngeom": 289,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "93b717035dcd82fbca4f12339ed85da5c82e426b8b772eb9c6a4aa211ee489ff",
+  "suite": "examples/ramekin_to_drawer_close",
+  "timestep": 0.002
+ },
+ "red_mug_to_microwave_close": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/red_mug_to_microwave_close/red_mug_to_microwave_close.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "microwave_1_main": 3.26,
+   "porcelain_mug_1_main": 0.016463,
+   "red_coffee_mug_1_main": 0.029353,
+   "table": 60.0
+  },
+  "nbody": 27,
+  "ngeom": 139,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "ec06f34dc331d0e14f9ec5d058ab709a7a11b32f7665b4bd01c4f112c5421442",
+  "suite": "examples/red_mug_to_microwave_close",
+  "timestep": 0.002
+ },
+ "shelf_soup_to_plate": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/shelf_soup_to_plate/shelf_soup_to_plate.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "alphabet_soup_1_main": 0.025851,
+   "black_book_1_main": 0.042547,
+   "plate_1_main": 0.011522,
+   "study_table": 29.62812,
+   "wooden_two_layer_shelf_1_main": 0.206332,
+   "yellow_book_1_main": 0.028125,
+   "yellow_book_2_main": 0.028125
+  },
+  "nbody": 29,
+  "ngeom": 137,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "9d5cc4bfd552175dbfc3bc6dd1161666a236cf72cd0d4b7dd9a04a618089e516",
+  "suite": "examples/shelf_soup_to_plate",
+  "timestep": 0.002
+ },
+ "wine_bottle_between": {
+  "control_freq": 20.0,
+  "controller": {
+   "actuator_range": [
+    [
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -80.0,
+     -12.0,
+     -12.0
+    ],
+    [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     12.0,
+     12.0
+    ]
+   ],
+   "control_delta": true,
+   "control_ori": true,
+   "damping_ratio": 1,
+   "damping_ratio_limits": [
+    0,
+    10
+   ],
+   "eef_name": "gripper0_grip_site",
+   "eef_rot_offset": [
+    0.0,
+    0.0,
+    -0.924188852,
+    0.382544905
+   ],
+   "impedance_mode": "fixed",
+   "input_max": 1,
+   "input_min": -1,
+   "joint_indexes": {
+    "joints": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "qpos": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "qvel": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "kp": 150,
+   "kp_limits": [
+    0,
+    300
+   ],
+   "ndim": 7,
+   "output_max": [
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "output_min": [
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "policy_freq": 20,
+   "ramp_ratio": 0.2,
+   "robot_name": "MountedPanda",
+   "type": "OSC_POSE",
+   "uncouple_pos_ori": true
+  },
+  "derived": {
+   "bddl": "examples/wine_bottle_between/wine_bottle_between.bddl",
+   "rule": "derived BDDL: class masses match frozen records"
+  },
+  "masses_kg": {
+   "akita_black_bowl_1_main": 0.005591,
+   "table": 60.0,
+   "white_cabinet_1_main": 9.176239,
+   "wine_bottle_1_main": 0.015394,
+   "wine_rack_1_main": 0.152748
+  },
+  "nbody": 31,
+  "ngeom": 206,
+  "oracle_version": "2.0.0",
+  "platform": {
+   "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "key": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+   "libc": "glibc 2.35",
+   "machine": "x86_64",
+   "mujoco": "3.7.0",
+   "numpy": "1.26.4",
+   "python": "3.10.12"
+  },
+  "sha256": "61455b763f963221a685a7db703fdd57a694221cc6adf9b53a4b399a25a9ac6f",
+  "suite": "examples/wine_bottle_between",
+  "timestep": 0.002
+ }
+}

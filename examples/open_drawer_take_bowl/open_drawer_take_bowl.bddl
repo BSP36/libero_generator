@@ -1,0 +1,131 @@
+(define (problem LIBERO_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language open the top drawer of the cabinet, take out the black bowl and put it to the right of the cream cheese box)
+    (:regions
+      (wooden_cabinet_1_init_region
+          (:target main_table)
+          (:ranges (
+              (0.02990 -0.24010 0.03010 -0.23990)
+            )
+          )
+          (:yaw_rotation (
+              (3.1416 3.1416)
+            )
+          )
+      )
+      (flat_stove_1_init_region
+          (:target main_table)
+          (:ranges (
+              (-0.41010 0.20990 -0.40990 0.21010)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (wine_rack_1_init_region
+          (:target main_table)
+          (:ranges (
+              (-0.26010 -0.26010 -0.25990 -0.25990)
+            )
+          )
+          (:yaw_rotation (
+              (3.1416 3.1416)
+            )
+          )
+      )
+      (cream_cheese_1_safe_region
+          (:target main_table)
+          (:ranges (
+              (0.250 -0.310 0.270 -0.290)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (plate_1_safe_region
+          (:target main_table)
+          (:ranges (
+              (0.250 -0.190 0.270 -0.170)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (wine_bottle_1_safe_region
+          (:target main_table)
+          (:ranges (
+              (0.250 -0.070 0.270 -0.050)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (akita_black_bowl_1_safe_region
+          (:target main_table)
+          (:ranges (
+              (0.250 -0.430 0.270 -0.410)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (akita_black_bowl_1_goal_region
+          (:target main_table)
+          (:ranges (
+              (-0.110 0.239 0.010 0.359)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (top_region
+          (:target wooden_cabinet_1)
+      )
+    )
+
+  (:fixtures
+    main_table - table
+    wooden_cabinet_1 - wooden_cabinet
+    flat_stove_1 - flat_stove
+    wine_rack_1 - wine_rack
+  )
+
+  (:objects
+    cream_cheese_1 - cream_cheese
+    plate_1 - plate
+    wine_bottle_1 - wine_bottle
+    akita_black_bowl_1 - akita_black_bowl
+  )
+
+  (:obj_of_interest
+    akita_black_bowl_1
+  )
+
+  (:init
+    (On wooden_cabinet_1 main_table_wooden_cabinet_1_init_region)
+    (On flat_stove_1 main_table_flat_stove_1_init_region)
+    (On wine_rack_1 main_table_wine_rack_1_init_region)
+    (On cream_cheese_1 main_table_cream_cheese_1_safe_region)
+    (On plate_1 main_table_plate_1_safe_region)
+    (On wine_bottle_1 main_table_wine_bottle_1_safe_region)
+    (On akita_black_bowl_1 main_table_akita_black_bowl_1_safe_region)
+    (Close wooden_cabinet_1_top_region)
+  )
+
+  (:goal
+    (And (Open wooden_cabinet_1_top_region) (On akita_black_bowl_1 main_table_akita_black_bowl_1_goal_region))
+  )
+
+)

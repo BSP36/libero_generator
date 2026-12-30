@@ -1,0 +1,5 @@
+{
+ "version": "2.0.0",
+ "fingerprint": "42f06ab70f584db101595c50c9cf07b824895034a5887ecbbf90bb69361c2222",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4"
+}

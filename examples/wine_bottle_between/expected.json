@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0007",
+ "n": 5,
+ "instruction": "put the wine bottle between the black bowl and the cabinet",
+ "platform": "aarch64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0007-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "1bc6df9d052bc55e",
+   "steps": 63
+  },
+  {
+   "episode": "RX-E-0007-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "f889307e6b63116d",
+   "steps": 63
+  },
+  {
+   "episode": "RX-E-0007-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "f2f50d418e3dc25d",
+   "steps": 62
+  },
+  {
+   "episode": "RX-E-0007-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "a6fdafff0aab80ce",
+   "steps": 64
+  },
+  {
+   "episode": "RX-E-0007-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "3b3db973d23380bf",
+   "steps": 63
+  }
+ ]
+}

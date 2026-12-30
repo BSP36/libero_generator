@@ -1,0 +1,68 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language put the red mug in the microwave and close the microwave)
+    (:regions
+      (microwave_1_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.00010 0.34990 0.00010 0.35010)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (porcelain_mug_1_safe_region
+          (:target kitchen_table)
+          (:ranges (
+              (0.250 -0.430 0.270 -0.410)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (red_coffee_mug_1_safe_region
+          (:target kitchen_table)
+          (:ranges (
+              (0.250 -0.190 0.270 -0.170)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (heating_region
+          (:target microwave_1)
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+    microwave_1 - microwave
+  )
+
+  (:objects
+    porcelain_mug_1 - porcelain_mug
+    red_coffee_mug_1 - red_coffee_mug
+  )
+
+  (:obj_of_interest
+    red_coffee_mug_1
+  )
+
+  (:init
+    (On microwave_1 kitchen_table_microwave_1_init_region)
+    (On porcelain_mug_1 kitchen_table_porcelain_mug_1_safe_region)
+    (On red_coffee_mug_1 kitchen_table_red_coffee_mug_1_safe_region)
+    (Open microwave_1)
+  )
+
+  (:goal
+    (And (In red_coffee_mug_1 microwave_1_heating_region) (Close microwave_1))
+  )
+
+)

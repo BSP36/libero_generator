@@ -1,0 +1,43 @@
+{
+ "name": "RX-E-0004",
+ "n": 5,
+ "instruction": "take the red mug out of the right compartment of the caddy and put it at the front of the table",
+ "platform": "x86_64-py3.10-mujoco3.7.0-numpy1.26.4",
+ "attempts": [
+  {
+   "episode": "RX-E-0004-0000",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "339a181e23e5f80d",
+   "steps": 147
+  },
+  {
+   "episode": "RX-E-0004-0001",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "1beb6d256544646e",
+   "steps": 146
+  },
+  {
+   "episode": "RX-E-0004-0002",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "582f4a8f6c8ce97d",
+   "steps": 146
+  },
+  {
+   "episode": "RX-E-0004-0003",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "99cbeceb618cfe63",
+   "steps": 154
+  },
+  {
+   "episode": "RX-E-0004-0004",
+   "accepted": true,
+   "reason": null,
+   "actions_sha16": "5b41c178981ab61d",
+   "steps": 155
+  }
+ ]
+}
